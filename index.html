@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Suhas Kunchapu | Robotics & Mechanical Design Engineer</title>
 <meta name="description" content="Suhas Kunchapu – Robotics & Mechanical Design Engineer. MSc Robotics & Autonomous Systems (Aston University). SolidWorks, LiDAR, autonomous mobile robots, PLC.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c2410c'/%3E%3Ctext x='50%25' y='54%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,Helvetica,sans-serif' font-weight='700' font-size='28' fill='white'%3ESK%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
@@ -62,6 +63,13 @@ h2 span{font-family:"JetBrains Mono",monospace;color:var(--accent);font-size:15p
 .note{font-size:14px;color:var(--muted);background:var(--accent-soft);border-radius:8px;padding:12px 14px;margin-top:12px}
 footer{padding:48px 0;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:14px}
 .contact-links{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:18px 0}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+.totop{position:fixed;right:20px;bottom:20px;width:44px;height:44px;border-radius:50%;background:var(--accent);color:#fff;border:0;font-size:20px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.18);opacity:0;pointer-events:none;transition:opacity .3s}
+.totop.show{opacity:1;pointer-events:auto}
+.card{transition:transform .2s ease,box-shadow .2s ease}
+.card:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(0,0,0,.07)}
 </style>
 </head>
 <body>
@@ -76,6 +84,7 @@ footer{padding:48px 0;border-top:1px solid var(--line);text-align:center;color:v
       <li><a href="#experience">Experience</a></li>
       <li><a href="#certifications">Certifications</a></li>
       <li><a href="#contact">Contact</a></li>
+      <li><a href="Suhas_Kunchapu_CV.pdf" download>CV ↓</a></li>
     </ul>
   </div>
 </nav>
@@ -87,6 +96,7 @@ footer{padding:48px 0;border-top:1px solid var(--line);text-align:center;color:v
     <p class="lede">MSc Robotics &amp; Autonomous Systems graduate (Aston University) with hands-on experience designing, building and wiring autonomous mobile robots in SolidWorks, integrating LiDAR and sensors, and troubleshooting real hardware.</p>
     <div class="cta">
       <a class="btn primary" href="mailto:ksuhasjaswanth@gmail.com">Get in touch</a>
+      <a class="btn" href="Suhas_Kunchapu_CV.pdf" download>Download CV ↓</a>
       <a class="btn" href="https://linkedin.com/in/suhas-jaswanth-kunchapu-6054ab197" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn" href="https://github.com/Suhaskunchapu-cmd" target="_blank" rel="noopener">GitHub</a>
     </div>
@@ -290,6 +300,7 @@ footer{padding:48px 0;border-top:1px solid var(--line);text-align:center;color:v
     <p>Open to robotics, automation and mechanical design roles across the UK.</p>
     <div class="contact-links">
       <a class="btn primary" href="mailto:ksuhasjaswanth@gmail.com">ksuhasjaswanth@gmail.com</a>
+      <a class="btn" href="Suhas_Kunchapu_CV.pdf" download>Download CV ↓</a>
       <a class="btn" href="https://linkedin.com/in/suhas-jaswanth-kunchapu-6054ab197" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn" href="https://github.com/Suhaskunchapu-cmd" target="_blank" rel="noopener">GitHub</a>
     </div>
@@ -297,5 +308,18 @@ footer{padding:48px 0;border-top:1px solid var(--line);text-align:center;color:v
   </div>
 </footer>
 
+<button class="totop" id="totop" aria-label="Back to top" onclick="window.scrollTo({top:0})">↑</button>
+<script>
+(function(){
+  var els=document.querySelectorAll('section h2, .card, .timeline .item, .about .big');
+  els.forEach(function(e){e.classList.add('reveal')});
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.12});
+    els.forEach(function(e){io.observe(e)});
+  } else { els.forEach(function(e){e.classList.add('in')}); }
+  var t=document.getElementById('totop');
+  window.addEventListener('scroll',function(){t.classList.toggle('show',window.scrollY>600)});
+})();
+</script>
 </body>
 </html>
