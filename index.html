@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Suhas Kunchapu | Robotics & Mechanical Design Engineer</title>
+<meta name="description" content="Suhas Kunchapu – Robotics & Mechanical Design Engineer. MSc Robotics & Autonomous Systems (Aston University). SolidWorks, LiDAR, autonomous mobile robots, PLC.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f6f3;--surface:#ffffff;--ink:#1c1d21;--muted:#5d6068;--line:#e3e1dc;
+  --accent:#c2410c;--accent-soft:#fdeee6;--chip:#f0eeea;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#121316;--surface:#1b1c20;--ink:#ecebe8;--muted:#a3a5ab;--line:#2c2d33;
+  --accent:#f0814a;--accent-soft:#2a1d17;--chip:#24252a;}
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+nav .brand{font-weight:700;color:var(--ink)}
+nav ul{display:flex;gap:22px;list-style:none;font-size:14px}
+nav ul a{color:var(--muted)}
+@media (max-width:640px){nav ul{display:none}}
+header{padding:88px 0 64px}
+.eyebrow{font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--accent);letter-spacing:.04em;text-transform:uppercase}
+h1{font-size:clamp(36px,6vw,56px);line-height:1.1;margin:14px 0 18px;letter-spacing:-.02em}
+.lede{font-size:19px;color:var(--muted);max-width:640px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-block;padding:11px 20px;border-radius:8px;font-weight:600;font-size:15px;border:1px solid var(--line);color:var(--ink);background:var(--surface)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.btn:hover{text-decoration:none;opacity:.9}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:40px;font-size:14px;color:var(--muted)}
+.facts b{color:var(--ink);display:block;font-size:15px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:26px;margin-bottom:28px;letter-spacing:-.01em}
+h2 span{font-family:"JetBrains Mono",monospace;color:var(--accent);font-size:15px;margin-right:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px}
+.card h3{font-size:17px;margin-bottom:4px}
+.meta{font-size:13px;color:var(--muted);margin-bottom:12px}
+.card p,.card li{font-size:15px;color:var(--muted)}
+.card ul{padding-left:18px}
+.card li{margin-bottom:4px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
+.tag{font-size:12px;background:var(--chip);border-radius:20px;padding:3px 10px;color:var(--ink)}
+.skills .card h3{font-size:15px;margin-bottom:10px;color:var(--accent)}
+.timeline .item{display:grid;grid-template-columns:170px 1fr;gap:20px;padding:20px 0;border-bottom:1px solid var(--line)}
+.timeline .item:last-child{border-bottom:0}
+.timeline .when{font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--muted);padding-top:3px}
+.timeline h3{font-size:17px}
+.timeline .org{color:var(--muted);font-size:14px;margin-bottom:8px}
+.timeline ul{padding-left:18px;color:var(--muted);font-size:15px}
+@media (max-width:640px){.timeline .item{grid-template-columns:1fr;gap:4px}}
+.note{font-size:14px;color:var(--muted);background:var(--accent-soft);border-radius:8px;padding:12px 14px;margin-top:12px}
+footer{padding:48px 0;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:14px}
+.contact-links{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin:18px 0}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#">Suhas Kunchapu</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header>
+  <div class="wrap">
+    <div class="eyebrow">Robotics &amp; Mechanical Design Engineer</div>
+    <h1>I design and build robots, from CAD to working hardware.</h1>
+    <p class="lede">MSc Robotics &amp; Autonomous Systems graduate (Aston University) with hands-on experience designing, building and wiring autonomous mobile robots in SolidWorks, integrating LiDAR and sensors, and troubleshooting real hardware.</p>
+    <div class="cta">
+      <a class="btn primary" href="mailto:ksuhasjaswanth@gmail.com">Get in touch</a>
+      <a class="btn" href="https://linkedin.com/in/suhas-kunchapu" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/Suhaskunchapu-cmd" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <div class="facts">
+      <div><b>Coventry, UK</b>Open to relocating anywhere in the UK</div>
+      <div><b>MSc Robotics</b>Aston University · Merit</div>
+      <div><b>BTech Robotics &amp; Automation</b>Distinction · Top 10%</div>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <h2><span>01</span>About</h2>
+    <div class="grid">
+      <div class="card">
+        <p>After graduating in robotics, I joined a group of friends to start a robotics venture. I designed, built and wired our first autonomous mobile robot prototype, ARJUNA. The team later grew it into the company Newrro. I then moved to the UK to deepen my knowledge with an MSc in Robotics &amp; Autonomous Systems at Aston University.</p>
+      </div>
+      <div class="card">
+        <p>Today I run a small 3D design and manufacturing business, designing bespoke parts in SolidWorks, and I tutor robotics. I'm looking for a role in robotics, automation or mechanical design where I can work hands-on with real machines and keep learning fast.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="skills">
+  <div class="wrap">
+    <h2><span>02</span>Skills</h2>
+    <div class="grid">
+      <div class="card"><h3>CAD &amp; Mechanical Design</h3><p>SolidWorks, Fusion 360, enclosures, brackets and mounts, design for manufacture, rapid prototyping, 3D printing (FDM/SLA)</p></div>
+      <div class="card"><h3>Robotics &amp; Sensors</h3><p>Autonomous mobile robots, 2D LiDAR, IMU, ultrasonic sensors, A* path planning, point-cloud filtering &amp; clustering, ROS (working knowledge)</p></div>
+      <div class="card"><h3>Electronics &amp; Controls</h3><p>Arduino, Raspberry Pi, STM, motor drivers, low-voltage DC systems, wiring, fault finding with a multimeter, PLC (Siemens S7 / TIA Portal)</p></div>
+      <div class="card"><h3>Programming</h3><p>Python, C/C++, MATLAB/Simulink, Git</p></div>
+      <div class="card"><h3>Leadership &amp; Teamwork</h3><p>Leading shifts and coordinating teams as a Duty Manager, prioritising tasks under pressure, solving problems on the spot, and supporting colleagues to hit targets</p></div>
+      <div class="card"><h3>Communication &amp; Customers</h3><p>Explaining technical topics clearly to non-specialists as a tutor, gathering client requirements and keeping customers updated in my design business, and handling customer issues in a busy store</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2><span>03</span>Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>ARJUNA – First Prototype</h3>
+        <div class="meta">Graduate robotics venture (later Newrro) · 2022–2023</div>
+        <ul>
+          <li>Designed the robot's structure, enclosures and sensor mounts in SolidWorks</li>
+          <li>Built the prototype and wired the LiDAR, sensors, controllers and power system</li>
+          <li>Tested and troubleshot hardware with the software team (ROS)</li>
+        </ul>
+        <div class="tags"><span class="tag">SolidWorks</span><span class="tag">AMR</span><span class="tag">LiDAR</span><span class="tag">Wiring</span></div>
+      </div>
+      <div class="card">
+        <h3>Autonomous Food Delivery Robot</h3>
+        <div class="meta">BTech final-year team project · 2022</div>
+        <ul>
+          <li>4-wheel-drive indoor robot using Raspberry Pi and Arduino</li>
+          <li>A* path planning on a pre-mapped layout</li>
+          <li>Ultrasonic obstacle avoidance, gyroscope and camera localisation</li>
+          <li>Demonstrated delivering to tables in a mock-up restaurant</li>
+        </ul>
+        <div class="tags"><span class="tag">A*</span><span class="tag">Raspberry Pi</span><span class="tag">Arduino</span><span class="tag">Python</span></div>
+      </div>
+      <div class="card">
+        <h3>Universal Robotic Gripper</h3>
+        <div class="meta">MSc project · Aston University</div>
+        <ul>
+          <li>Arduino-controlled gripper with motors, drivers and ultrasonic sensors</li>
+          <li>Control logic in C++, validated in simulation before hardware testing</li>
+          <li>90% gripping accuracy across varied object shapes</li>
+        </ul>
+        <div class="tags"><span class="tag">C++</span><span class="tag">Arduino</span><span class="tag">Sensors</span></div>
+      </div>
+      <div class="card">
+        <h3>LiDAR-Based Mapping Robot</h3>
+        <div class="meta">MSc project · Aston University</div>
+        <ul>
+          <li>Integrated a 2D LiDAR into a mobile robot platform</li>
+          <li>Point-cloud pre-processing pipeline: filtering and clustering</li>
+          <li>Reliable obstacle detection up to ~8 m</li>
+        </ul>
+        <div class="tags"><span class="tag">LiDAR</span><span class="tag">Point clouds</span><span class="tag">Python</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="timeline">
+  <div class="wrap">
+    <h2><span>04</span>Experience &amp; Education</h2>
+    <div class="item">
+      <div class="when">Aug 2026 – Now</div>
+      <div><h3>Founder &amp; Design Engineer</h3><div class="org">Self-employed 3D design &amp; manufacturing, UK</div>
+        <ul><li>Design bespoke parts in SolidWorks from customer requirements through to manufacture and delivery</li><li>Optimise print settings and materials for strength, quality and consistency</li></ul></div>
+    </div>
+    <div class="item">
+      <div class="when">Mar 2025 – Now</div>
+      <div><h3>Freelance Robotics Tutor &amp; CAD Designer</h3><div class="org">Self-employed, UK</div>
+        <ul><li>Teach robotics and CAD fundamentals, breaking complex ideas into clear, practical steps</li><li>Design custom SolidWorks components for clients</li></ul></div>
+    </div>
+    <div class="item">
+      <div class="when">Jul 2024 – Now</div>
+      <div><h3>Duty Manager</h3><div class="org">Iceland Foods, Coventry</div>
+        <ul><li>Run shifts and lead the team, organising staff, tasks and priorities to keep a busy store running smoothly</li><li>Oversee stock control, deliveries and online orders, and resolve operational and customer issues quickly</li><li>Awarded Best Employee of the Year</li></ul></div>
+    </div>
+    <div class="item">
+      <div class="when">Sep 2023 – Sep 2024</div>
+      <div><h3>MSc Robotics &amp; Autonomous Systems (Merit)</h3><div class="org">Aston University, Birmingham</div>
+        <ul><li>Modules incl. Power Electronics &amp; Electric Drives, Applied Industrial Robotics (First Class)</li></ul></div>
+    </div>
+    <div class="item">
+      <div class="when">2022 – Aug 2023</div>
+      <div><h3>Founding Member, Robotics Hardware</h3><div class="org">Graduate robotics venture (later Newrro), Bengaluru</div>
+        <ul><li>Designed, built and wired the first ARJUNA autonomous mobile robot prototype</li></ul></div>
+    </div>
+    <div class="item">
+      <div class="when">2018 – 2022</div>
+      <div><h3>BTech Robotics &amp; Automation (Distinction)</h3><div class="org">Jain University, India</div>
+        <ul><li>Top 10% of cohort</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="certifications">
+  <div class="wrap">
+    <h2><span>05</span>Certifications</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>PLC Fundamentals (Level I)</h3>
+        <div class="meta">Paul Lynn · Udemy &amp; PLC Dojo · March 2026 · 25.5 hours</div>
+        <p>Ladder logic, project architecture, alarm handling, debugging, simulation, HOA programming, HMI development and integration, analog and digital signal processing, and safety.</p>
+        <div class="tags">
+          <a class="tag" href="https://www.udemy.com/certificate/UC-335abaf0-ce56-45a6-a096-e0f61dfafe78/" target="_blank" rel="noopener">Udemy certificate ↗</a>
+          <a class="tag" href="https://www.plcdojo.com/certificates/jc1afonry4" target="_blank" rel="noopener">PLC Dojo certificate ↗</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Python 3 Programming (5 courses)</h3>
+        <div class="meta">University of Michigan · Coursera · 2020</div>
+        <ul>
+          <li><a href="https://coursera.org/verify/C7WDL4G4E8H2" target="_blank" rel="noopener">Python Basics ↗</a></li>
+          <li><a href="https://coursera.org/verify/EXPSUEL7DSCQ" target="_blank" rel="noopener">Python Functions, Files, and Dictionaries ↗</a></li>
+          <li><a href="https://coursera.org/verify/B55PUEGKVDXY" target="_blank" rel="noopener">Data Collection and Processing with Python ↗</a></li>
+          <li><a href="https://coursera.org/verify/TNW6ND8YNSPR" target="_blank" rel="noopener">Python Classes and Inheritance ↗</a></li>
+          <li><a href="https://coursera.org/verify/EFQURPMKW6ZC" target="_blank" rel="noopener">Python Project: Software Engineering and Image Manipulation ↗</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2 style="margin-bottom:8px">Let's talk</h2>
+    <p>Open to robotics, automation and mechanical design roles across the UK.</p>
+    <div class="contact-links">
+      <a class="btn primary" href="mailto:ksuhasjaswanth@gmail.com">ksuhasjaswanth@gmail.com</a>
+      <a class="btn" href="https://linkedin.com/in/suhas-kunchapu" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/Suhaskunchapu-cmd" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <p>© 2026 Suhas Kunchapu</p>
+  </div>
+</footer>
+
+</body>
+</html>
