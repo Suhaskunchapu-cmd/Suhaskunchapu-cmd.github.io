@@ -90,6 +90,18 @@ footer{padding:48px 0;border-top:1px solid var(--line);text-align:center;color:v
 .rover-track{position:fixed;top:80px;right:22px;bottom:84px;width:56px;z-index:5;pointer-events:none}
 .rover-track svg{width:100%;height:100%;overflow:visible}
 @media (max-width:1180px){.rover-track{display:none}}
+.design-head{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;margin-bottom:8px}
+.lede-sm{color:var(--muted);max-width:620px;margin-top:-12px;margin-bottom:28px}
+.gears{width:200px;flex:none;margin-top:-18px}
+.gear-fill{fill:none;stroke:var(--accent);stroke-width:2;stroke-linejoin:round}
+.gear-b{stroke:var(--ink);opacity:.75}
+.gear-ring{fill:none;stroke:var(--accent);stroke-width:1.2;stroke-dasharray:3 3;opacity:.7}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s}
+.step{position:relative}
+.step-n{font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--accent);margin-bottom:8px}
+.step:not(:last-child)::after{content:"→";position:absolute;right:-13px;top:50%;transform:translateY(-50%);color:var(--accent);font-size:16px;z-index:2}
+@media (max-width:860px){.steps{grid-template-columns:1fr 1fr}.step::after{display:none}.gears{width:140px}}
+@media (max-width:560px){.steps{grid-template-columns:1fr}.design-head{flex-direction:column}.gears{align-self:center}}
 </style>
 </head>
 <body>
@@ -99,6 +111,7 @@ footer{padding:48px 0;border-top:1px solid var(--line);text-align:center;color:v
     <a class="brand" href="#">Suhas Kunchapu</a>
     <ul>
       <li><a href="#about">About</a></li>
+      <li><a href="#design">Design</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#projects">Projects</a></li>
       <li><a href="#experience">Experience</a></li>
@@ -183,9 +196,30 @@ footer{padding:48px 0;border-top:1px solid var(--line);text-align:center;color:v
   </div>
 </section>
 
+<section id="design">
+  <div class="wrap">
+    <div class="design-head">
+      <div>
+        <h2><span>02</span>How I design &amp; build</h2>
+        <p class="lede-sm">Robotics starts with good mechanical design. Whether it's a robot chassis or a customer's custom part, I follow the same process, from an idea to a real, tested object.</p>
+      </div>
+      <svg class="gears" viewBox="0 0 220 150" aria-hidden="true">
+        <g transform="translate(72,78)"><g id="gearA"><path d="M48.00,0.00 L47.84,3.87 L57.48,7.79 L55.16,17.92 L44.79,17.27 L43.25,20.83 L43.25,20.83 L41.42,24.25 L48.41,31.95 L41.92,40.08 L32.86,34.99 L29.93,37.53 L29.93,37.53 L26.80,39.82 L29.75,49.79 L20.38,54.30 L14.42,45.78 L10.68,46.80 L10.68,46.80 L6.87,47.51 L5.20,57.77 L-5.20,57.77 L-6.87,47.51 L-10.68,46.80 L-10.68,46.80 L-14.42,45.78 L-20.38,54.30 L-29.75,49.79 L-26.80,39.82 L-29.93,37.53 L-29.93,37.53 L-32.86,34.99 L-41.92,40.08 L-48.41,31.95 L-41.42,24.25 L-43.25,20.83 L-43.25,20.83 L-44.79,17.27 L-55.16,17.92 L-57.48,7.79 L-47.84,3.87 L-48.00,0.00 L-48.00,0.00 L-47.84,-3.87 L-57.48,-7.79 L-55.16,-17.92 L-44.79,-17.27 L-43.25,-20.83 L-43.25,-20.83 L-41.42,-24.25 L-48.41,-31.95 L-41.92,-40.08 L-32.86,-34.99 L-29.93,-37.53 L-29.93,-37.53 L-26.80,-39.82 L-29.75,-49.79 L-20.38,-54.30 L-14.42,-45.78 L-10.68,-46.80 L-10.68,-46.80 L-6.87,-47.51 L-5.20,-57.77 L5.20,-57.77 L6.87,-47.51 L10.68,-46.80 L10.68,-46.80 L14.42,-45.78 L20.38,-54.30 L29.75,-49.79 L26.80,-39.82 L29.93,-37.53 L29.93,-37.53 L32.86,-34.99 L41.92,-40.08 L48.41,-31.95 L41.42,-24.25 L43.25,-20.83 L43.25,-20.83 L44.79,-17.27 L55.16,-17.92 L57.48,-7.79 L47.84,-3.87 L48.00,0.00 Z M14,0 A14,14 0 1,0 -14,0 A14,14 0 1,0 14,0 Z" fill-rule="evenodd" class="gear-fill"/><circle r="22" class="gear-ring"/></g></g>
+        <g transform="translate(166,60)"><g id="gearB"><path d="M29.00,0.00 L28.77,3.63 L37.17,7.90 L33.55,17.84 L24.38,15.71 L22.22,18.64 L22.22,18.64 L19.70,21.28 L23.40,29.94 L14.24,35.23 L8.58,27.70 L5.04,28.56 L5.04,28.56 L1.42,28.97 L-1.33,37.98 L-11.74,36.14 L-11.24,26.73 L-14.50,25.11 L-14.50,25.11 L-17.53,23.10 L-25.43,28.24 L-32.23,20.14 L-25.79,13.26 L-27.25,9.92 L-27.25,9.92 L-28.28,6.42 L-37.63,5.29 L-37.63,-5.29 L-28.28,-6.42 L-27.25,-9.92 L-27.25,-9.92 L-25.79,-13.26 L-32.23,-20.14 L-25.43,-28.24 L-17.53,-23.10 L-14.50,-25.11 L-14.50,-25.11 L-11.24,-26.73 L-11.74,-36.14 L-1.33,-37.98 L1.42,-28.97 L5.04,-28.56 L5.04,-28.56 L8.58,-27.70 L14.24,-35.23 L23.40,-29.94 L19.70,-21.28 L22.22,-18.64 L22.22,-18.64 L24.38,-15.71 L33.55,-17.84 L37.17,-7.90 L28.77,-3.63 L29.00,-0.00 Z M10,0 A10,10 0 1,0 -10,0 A10,10 0 1,0 10,0 Z" fill-rule="evenodd" class="gear-fill gear-b"/><circle r="15" class="gear-ring"/></g></g>
+      </svg>
+    </div>
+    <div class="steps">
+      <div class="step card"><div class="step-n">01</div><h3>Understand the need</h3><p>Gather the requirements: what it must do, where it fits, what it has to hold or survive, and what the customer or team actually needs.</p></div>
+      <div class="step card"><div class="step-n">02</div><h3>Design in CAD</h3><p>Model parts and assemblies in SolidWorks or Fusion 360: structures, enclosures, brackets and sensor mounts, designed with manufacture and assembly in mind.</p></div>
+      <div class="step card"><div class="step-n">03</div><h3>Prototype &amp; make</h3><p>Turn the model into a real part with 3D printing (FDM/SLA), choosing materials, infill and layer height for strength and finish, then assemble and wire it up.</p></div>
+      <div class="step card"><div class="step-n">04</div><h3>Test &amp; improve</h3><p>Check fit and function, find what doesn't work, and iterate on the design until it's right. That's how ARJUNA's first prototype and my customers' parts came together.</p></div>
+    </div>
+  </div>
+</section>
+
 <section id="skills" class="skills">
   <div class="wrap">
-    <h2><span>02</span>Skills</h2>
+    <h2><span>03</span>Skills</h2>
     <div class="grid">
       <div class="card"><h3>CAD &amp; Mechanical Design</h3><p>SolidWorks, Fusion 360, enclosures, brackets and mounts, design for manufacture, rapid prototyping, 3D printing (FDM/SLA)</p></div>
       <div class="card"><h3>Robotics &amp; Sensors</h3><p>Autonomous mobile robots, 2D LiDAR, IMU, ultrasonic sensors, A* path planning, point-cloud filtering &amp; clustering, ROS (working knowledge)</p></div>
@@ -199,7 +233,7 @@ footer{padding:48px 0;border-top:1px solid var(--line);text-align:center;color:v
 
 <section id="projects">
   <div class="wrap">
-    <h2><span>03</span>Projects</h2>
+    <h2><span>04</span>Projects</h2>
     <div class="grid">
       <div class="card">
         <h3>ARJUNA – First Prototype</h3>
@@ -258,7 +292,7 @@ footer{padding:48px 0;border-top:1px solid var(--line);text-align:center;color:v
 
 <section id="experience" class="timeline">
   <div class="wrap">
-    <h2><span>04</span>Experience &amp; Education</h2>
+    <h2><span>05</span>Experience &amp; Education</h2>
     <div class="item">
       <div class="when">Aug 2026 – Now</div>
       <div><h3>Founder &amp; Design Engineer</h3><div class="org">Self-employed 3D design &amp; manufacturing, UK</div>
@@ -294,7 +328,7 @@ footer{padding:48px 0;border-top:1px solid var(--line);text-align:center;color:v
 
 <section id="certifications">
   <div class="wrap">
-    <h2><span>05</span>Certifications</h2>
+    <h2><span>06</span>Certifications</h2>
     <div class="grid">
       <div class="card">
         <h3>PLC Fundamentals (Level I)</h3>
@@ -409,6 +443,7 @@ footer{padding:48px 0;border-top:1px solid var(--line);text-align:center;color:v
   function build(){
     svg.innerHTML='';
     var W=wrap.clientWidth,H=wrap.clientHeight,cx=W/2,amp=W*0.28,pts=[];
+    if(!W||H<50){rover=null;L=0;return;}
     for(var y=0;y<=H;y+=6){
       var t=y/H;
       // gentle bends in a few places, straight elsewhere
@@ -432,6 +467,7 @@ footer{padding:48px 0;border-top:1px solid var(--line);text-align:center;color:v
     place(cur,true);
   }
   function place(p,force){
+    if(!rover||!L) return;
     var len=Math.max(0.001,Math.min(L-0.5,p*L));
     var a=base.getPointAtLength(len), b=base.getPointAtLength(Math.min(L,len+2));
     var ang=Math.atan2(b.y-a.y,b.x-a.x)*180/Math.PI+90; // nose points along +y (down)
@@ -454,6 +490,15 @@ footer{padding:48px 0;border-top:1px solid var(--line);text-align:center;color:v
   window.addEventListener('scroll',readScroll,{passive:true});
   window.addEventListener('resize',function(){build()});
   build();readScroll();cur=target;requestAnimationFrame(tick);
+})();
+</script>
+<script>
+(function(){
+  var a=document.getElementById('gearA'), b=document.getElementById('gearB'); if(!a) return;
+  var reduce=window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function upd(){var r=window.scrollY*0.25; a.setAttribute('transform','rotate('+r.toFixed(1)+')'); b.setAttribute('transform','rotate('+(-r*14/9+10).toFixed(1)+')');}
+  if(!reduce){window.addEventListener('scroll',upd,{passive:true});}
+  upd();
 })();
 </script>
 </body>
